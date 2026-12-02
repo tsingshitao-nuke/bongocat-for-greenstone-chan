@@ -1,0 +1,68 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "seethrough_split.moc3",
+		"Textures": [
+			"seethrough_split.4096/texture_00.png"
+		],
+		"Physics": "seethrough_split.physics3.json",
+		"DisplayInfo": "seethrough_split.cdi3.json",
+		"Expressions": [
+			{
+				"Name": "微笑",
+				"File": "seethrough_split.smile.exp3.json"
+			},
+			{
+				"Name": "悲伤",
+				"File": "seethrough_split.sad.exp3.json"
+			},
+			{
+				"Name": "生气",
+				"File": "seethrough_split.angry.exp3.json"
+			},
+			{
+				"Name": "惊讶",
+				"File": "seethrough_split.surprised.exp3.json"
+			}
+		],
+		"Motions": {
+			"Idle": [
+				{
+					"File": "seethrough_split.idle.motion3.json"
+				}
+			],
+			"Blink": [
+				{
+					"File": "seethrough_split.blink.motion3.json"
+				}
+			],
+			"Nod": [
+				{
+					"File": "seethrough_split.nod.motion3.json"
+				}
+			],
+			"Shake": [
+				{
+					"File": "seethrough_split.shake.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}
