@@ -2,7 +2,7 @@
 
 > 格林石东酱（Greenstone-chan）—— 一个基于 [BongoCat](https://github.com/vladelaina/BongoCat) 的 Live2D 桌宠模型包 🐾
 
-[English](README.md) • **简体中文**
+[English](README.md) • **简体中文** • [Русский](README_ru-RU.md)
 
 ## 🎬 效果预览
 

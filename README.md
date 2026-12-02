@@ -2,7 +2,7 @@
 
 > A Live2D model pack for the [BongoCat](https://github.com/vladelaina/BongoCat) desktop pet 🐾
 
-**English** • [简体中文](README_zh-CN.md)
+**English** • [简体中文](README_zh-CN.md) • [Русский](README_ru-RU.md)
 
 ## 🎬 Preview
 
